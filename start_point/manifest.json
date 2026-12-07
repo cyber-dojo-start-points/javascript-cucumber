@@ -1,14 +1,14 @@
 {
-  "display_name": "JavaScript 26.13.1, Cucumber 13.3.0",
+  "display_name": "JavaScript 26.14.0, Cucumber 13.3.0",
   "language": [
     "JavaScript",
-    "26.13.1"
+    "26.14.0"
   ],
   "test_framework": [
     "Cucumber",
     "13.3.0"
   ],
-  "image_name": "ghcr.io/cyber-dojo-languages/javascript_node_cucumber:99bac33@sha256:bae57f0f5f5d2438e479ffbd6f8c70a58b834c6a68abe6ff74a313fd1fef08d6",
+  "image_name": "ghcr.io/cyber-dojo-languages/javascript_node_cucumber:b89c046@sha256:6fdd475770dce74d52cb96ef469cf4c9161a85d1d7444381d6fe47bc1ce86a3d",
   "visible_filenames": [
     "hiker.feature",
     "hiker.js",
